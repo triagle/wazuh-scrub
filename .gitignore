@@ -1,0 +1,8 @@
+# Never commit these: they map stand-ins back to real names
+*.names.csv
+*.key
+# The made-up example is the one exception
+!examples/alerts-sample.names.csv
+
+__pycache__/
+.pytest_cache/

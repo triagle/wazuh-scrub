@@ -1,0 +1,11 @@
+kind,real,stand_in
+address,10.20.4.17,10.223.123.154
+domain,CORP,dom-4363753a
+domain,corp.example,dom-feeef83c.example
+host,FIN-LAPTOP-07,host-4cd41da7
+host,FS02,host-275849dc
+host,mail-1,host-b2472aaf
+host,wazuh-server,host-d3776e70
+host,web-1,host-037f8341
+user,r.iyer,user-f13bcab3
+user,svc_payroll,user-f22d54f2
